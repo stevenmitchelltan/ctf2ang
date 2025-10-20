@@ -1,6 +1,6 @@
 # Examples
 
-This directory contains example usage and validation demonstrations.
+This directory contains example usage and validation tools.
 
 ## Files
 
@@ -14,6 +14,24 @@ Demonstrates how to use the ctf2ang library in Python code:
 ```bash
 python examples/example_usage.py
 ```
+
+### `validate_conversion.py`
+Automated validation script to verify conversion accuracy:
+- Compares CTF and ANG files point-by-point
+- Checks Euler angles, positions, phases, quality metrics
+- Provides detailed pass/fail report
+
+**Usage:**
+```bash
+python examples/validate_conversion.py input.ctf output.ang
+```
+
+### `VALIDATION.md`
+Comprehensive guide to validating conversions:
+- How to use the validation script
+- Manual verification methods
+- Using EBSD software (MTEX, OIM, DREAM.3D)
+- Troubleshooting tips
 
 ### `EXAMPLE_VALIDATION.md`
 Shows validation results from converting a real EBSD dataset:

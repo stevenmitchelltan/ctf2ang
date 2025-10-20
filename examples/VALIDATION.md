@@ -10,7 +10,7 @@ matches what the original MATLAB ctf2angMTEX tool would produce.
 Run the included validation script:
 
 ```bash
-python validate_conversion.py "input.ctf" "output.ang"
+python examples/validate_conversion.py "input.ctf" "output.ang"
 ```
 
 This script performs the following checks:
@@ -212,9 +212,9 @@ with the following characteristics:
 ## Support
 
 If validation fails:
-1. Run `python validate_conversion.py` and check error messages
+1. Run `python examples/validate_conversion.py` and check error messages
 2. Manually compare a few data points
-3. Check the space group mapping in `converter.py`
+3. Check the space group mapping in `src/ctf2ang/converter.py`
 4. Open an issue on GitHub with:
    - Sample CTF file (if possible)
    - Validation script output

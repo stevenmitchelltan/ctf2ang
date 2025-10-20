@@ -148,7 +148,7 @@ The converter assumes:
 
 **Automated Validation:**
 ```bash
-python validate_conversion.py input.ctf output.ang
+python examples/validate_conversion.py input.ctf output.ang
 ```
 
 This validates:
@@ -164,7 +164,7 @@ This validates:
 3. Check phase distributions and grain structures
 4. Verify that misorientation angles are preserved
 
-See [VALIDATION.md](VALIDATION.md) for detailed validation procedures.
+See [examples/VALIDATION.md](examples/VALIDATION.md) for detailed validation procedures.
 
 ## Project Structure
 
@@ -177,8 +177,14 @@ ctf2ang/
 │   ├── writer.py        # ANG file writing
 │   └── cli.py           # Command-line interface
 ├── tests/               # Unit tests
-├── examples/            # Example scripts
+├── examples/            # Examples and validation tools
+│   ├── example_usage.py
+│   ├── validate_conversion.py
+│   ├── VALIDATION.md
+│   └── EXAMPLE_VALIDATION.md
 ├── README.md            # This file
+├── CHANGELOG.md         # Version history
+├── CONTRIBUTING.md      # Contribution guide
 ├── LICENSE              # MIT License
 ├── requirements.txt     # Dependencies
 └── pyproject.toml       # Package configuration
