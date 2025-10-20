@@ -180,8 +180,7 @@ ctf2ang/
 ├── examples/            # Examples and validation tools
 │   ├── example_usage.py
 │   ├── validate_conversion.py
-│   ├── VALIDATION.md
-│   └── EXAMPLE_VALIDATION.md
+│   └── VALIDATION.md
 ├── README.md            # This file
 ├── CHANGELOG.md         # Version history
 ├── CONTRIBUTING.md      # Contribution guide

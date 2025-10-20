@@ -32,14 +32,7 @@ Comprehensive guide to validating conversions:
 - Manual verification methods
 - Using EBSD software (MTEX, OIM, DREAM.3D)
 - Troubleshooting tips
-
-### `EXAMPLE_VALIDATION.md`
-Shows validation results from converting a real EBSD dataset:
-- 137,388 data points
-- 428 × 321 grid
-- Fe-BCC and Fe-FCC phases
-
-This serves as proof that the converter produces accurate results.
+- Example validation output
 
 ## Running Examples
 
