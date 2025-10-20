@@ -30,26 +30,10 @@ by Dr. Frank Niessen.
 
 ## Installation
 
-### From GitHub
-
 ```bash
 git clone https://github.com/stevenmitchelltan/ctf2ang.git
 cd ctf2ang
 pip install -e .
-```
-
-### Using pip (once published to PyPI)
-
-```bash
-pip install ctf2ang
-```
-
-### Development installation
-
-```bash
-git clone https://github.com/stevenmitchelltan/ctf2ang.git
-cd ctf2ang
-pip install -e ".[dev]"
 ```
 
 ## Quick Start

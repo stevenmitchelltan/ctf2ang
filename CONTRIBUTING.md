@@ -22,7 +22,7 @@ provides guidelines for contributing to the project.
 
 3. Install in development mode:
    ```bash
-   pip install -e ".[dev]"
+   pip install -e .
    ```
 
 4. Create a feature branch:
@@ -36,11 +36,6 @@ Run the test suite before submitting changes:
 
 ```bash
 python tests/test_converter.py
-```
-
-For pytest (if installed):
-```bash
-pytest tests/
 ```
 
 Ensure all tests pass before creating a pull request.
