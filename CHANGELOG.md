@@ -16,8 +16,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 - Python API for programmatic usage
 - Support for multiple phases (Fe-BCC, Fe-FCC, etc.)
 - Automatic grid parameter detection
-- Comprehensive documentation (README, QUICKSTART)
+- Comprehensive documentation (README with Quick Start)
 - Example usage scripts
+- Automated validation tools
 - Unit tests for parser, converter, and writer
 - MIT License
 

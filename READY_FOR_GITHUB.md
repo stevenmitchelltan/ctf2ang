@@ -110,9 +110,8 @@ ctf2ang/
 │   │   ├── writer.py          (159 lines)
 │   │   └── cli.py             (129 lines)
 │
-├── 📚 Documentation (7 files)
-│   ├── README.md              (7 KB - with badges!)
-│   ├── QUICKSTART.md          (2 KB)
+├── 📚 Documentation (6 files)
+│   ├── README.md              (7 KB - with badges & Quick Start!)
 │   ├── VALIDATION.md          (6 KB)
 │   ├── CHANGELOG.md
 │   ├── CONTRIBUTING.md
@@ -133,7 +132,7 @@ ctf2ang/
     └── .gitignore
 ```
 
-**Total**: 18 files, 2,478 lines of code and documentation
+**Total**: 17 files, 2,383 lines of code and documentation
 
 ---
 
